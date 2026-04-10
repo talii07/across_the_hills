@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Across The Hills | Explore Rwanda Tourism</title>
+    <meta name="description" content="Discover the beauty of Rwanda, the Land of a Thousand Hills. Explore national parks, wildlife, and cultural heritage.">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">ACROSS<span>THEHILLS</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="guides.html">Tour Guides</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li class="mobile-only"><a href="contact.html" class="btn btn-primary">Book a Trip</a></li>
+        </ul>
+        <a href="destinations.html" class="btn btn-primary">Book a Trip</a>
+        <div class="menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/images/volcanoes.png');">
+        <h1>Land of a Thousand Hills</h1>
+        <p>Experience the heart of Africa through breathtaking landscapes, majestic wildlife, and a culture of resilience and warmth.</p>
+        <div class="hero-btns">
+            <a href="destinations.html" class="btn btn-primary">Explore Destinations</a>
+            <a href="about.html" class="btn" style="border: 1px solid white;">Learn More</a>
+        </div>
+    </header>
+
+    <section class="info-section" style="padding: 4rem 10%; text-align: center;">
+        <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">Why Visit Rwanda?</h2>
+        <div class="destinations-grid">
+            <div class="card">
+                <h3 style="color: var(--accent); margin-bottom: 1rem;">Conservation</h3>
+                <p>Home to the endangered mountain gorillas and committed to preserving its biodiversity.</p>
+            </div>
+            <div class="card">
+                <h3 style="color: var(--accent); margin-bottom: 1rem;">Safety</h3>
+                <p>One of the safest and cleanest countries in Africa, with a welcoming atmosphere.</p>
+            </div>
+            <div class="card">
+                <h3 style="color: var(--accent); margin-bottom: 1rem;">Adventure</h3>
+                <p>From volcano climbing to canopy walkways, every moment is an adventure.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured-destinations" style="padding: 4rem 10%;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2rem;">
+            <h2>Top Destinations</h2>
+            <a href="destinations.html" style="color: var(--accent); text-decoration: none;">View All &rarr;</a>
+        </div>
+        <div id="destinations-container" class="destinations-grid">
+            <!-- Dynamic Content Load via JS -->
+            <p>Loading breathtaking places...</p>
+        </div>
+    </section>
+
+    <footer style="padding: 4rem 10%; border-top: 1px solid var(--glass-border); text-align: center;">
+        <p>&copy; 2026 Across The Hills - Rwanda Tourism. All Rights Reserved.</p>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

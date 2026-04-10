@@ -1,0 +1,41 @@
+{
+    "destinations": [
+        {
+            "id": 1,
+            "name": "Volcanoes National Park",
+            "slug": "volcanoes-national-park",
+            "description": "Home to the majestic Mountain Gorillas.",
+            "long_description": "Volcanoes National Park is situated in northwestern Rwanda and borders Virunga National Park in the Democratic Republic of Congo and Mgahinga Gorilla National Park in Uganda. The national park is known as a haven for the rare and endangered mountain gorilla and golden monkeys.",
+            "image_url": "assets/images/volcanoes.png",
+            "location": "Musanze"
+        },
+        {
+            "id": 2,
+            "name": "Akagera National Park",
+            "slug": "akagera-national-park",
+            "description": "A classic African savannah experience.",
+            "long_description": "Akagera National Park is located in the east of Rwanda, bordering Tanzania. It is characterized by woodland, swamps, low mountains and savannah.",
+            "image_url": "assets/images/akagera.png",
+            "location": "Kayonza"
+        },
+        {
+            "id": 3,
+            "name": "Nyungwe Forest",
+            "slug": "nyungwe-forest",
+            "description": "Ancient rainforest with rich biodiversity.",
+            "long_description": "Nyungwe Forest is one of the oldest rainforests in Africa. It is a primate paradise, home to 13 species including chimpanzees and Colobus monkeys.",
+            "image_url": "assets/images/nyungwe.png",
+            "location": "Nyamagabe"
+        }
+    ],
+    "guides": [
+        {
+            "id": 1,
+            "name": "Jean-Paul Habimana",
+            "bio": "Expert in wildlife and gorilla trekking.",
+            "experience_years": 12,
+            "rating": 5,
+            "image_url": "assets/images/guide1.png"
+        }
+    ]
+}

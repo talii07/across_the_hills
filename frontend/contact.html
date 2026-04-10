@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Across The Hills Rwanda</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 1rem;
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            color: white;
+            font-family: inherit;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">ACROSS<span>THEHILLS</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="guides.html">Tour Guides</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact Us</a></li>
+            <li class="mobile-only"><a href="contact.html" class="btn btn-primary">Book a Trip</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Book a Trip</a>
+        <div class="menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header class="hero" style="min-height: 40vh; height: 40vh; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../backend/storage/app/public/contact_bg.png');">
+        <h1>Book Your Journey</h1>
+        <p>Tell us about your dream trip and we'll make it happen.</p>
+    </header>
+
+    <section style="padding: 4rem 10%;">
+        <div class="card">
+            <h2 style="margin-bottom: 2rem; text-align: center;">Inquiry Form</h2>
+            <form id="booking-form">
+                <div>
+                    <label>Full Name</label>
+                    <input type="text" id="name" required placeholder="Enter your name">
+                </div>
+                <div>
+                    <label>Email Address</label>
+                    <input type="email" id="email" required placeholder="Enter your email">
+                </div>
+                <div>
+                    <label>Select Destination</label>
+                    <select id="destination" required>
+                        <option value="">Choosing an attraction...</option>
+                        <!-- Dynamic -->
+                    </select>
+                </div>
+                <div>
+                    <label>Select Tour Guide</label>
+                    <select id="guide" required>
+                        <option value="">Choosing a guide...</option>
+                        <!-- Dynamic -->
+                    </select>
+                </div>
+                <div>
+                    <label>Preferred Visit Date</label>
+                    <input type="date" id="visit_date" required>
+                </div>
+                <div>
+                    <label>Additional Message</label>
+                    <textarea id="message" rows="5" placeholder="Any special requests?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Booking Request</button>
+            </form>
+            <div id="form-response" style="margin-top: 1rem; text-align: center;"></div>
+        </div>
+    </section>
+
+    <footer style="padding: 4rem 10%; border-top: 1px solid var(--glass-border); text-align: center;">
+        <p>&copy; 2026 Across The Hills - Rwanda Tourism. All Rights Reserved.</p>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

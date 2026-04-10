@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destination Details | Across The Hills Rwanda</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">ACROSS<span>THEHILLS</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="guides.html">Tour Guides</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li class="mobile-only"><a href="contact.html" class="btn btn-primary">Book a Trip</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Book a Trip</a>
+        <div class="menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header id="details-hero" class="hero" style="min-height: 60vh; height: 60vh;">
+        <h1 id="dest-name">Destination Name</h1>
+        <p id="dest-location">Location, Rwanda</p>
+    </header>
+
+    <section style="padding: 4rem 10%;">
+        <div class="card">
+            <h2>About this place</h2>
+            <p id="dest-long-description" style="margin-top: 1rem; font-size: 1.1rem; line-height: 1.8;">
+                Loading the details of this amazing location...
+            </p>
+            <div style="margin-top: 2rem; display: flex; gap: 1rem;">
+                <a href="contact.html" class="btn btn-primary" id="book-this">Book a Visit Here</a>
+                <a href="destinations.html" class="btn" style="border: 1px solid white;">Back to All Destinations</a>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 4rem 10%; border-top: 1px solid var(--glass-border); text-align: center;">
+        <p>&copy; 2026 Across The Hills - Rwanda Tourism. All Rights Reserved.</p>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+    <script>
+        // Specific logic for details page
+        const urlParams = new URLSearchParams(window.location.search);
+        const slug = urlParams.get('slug');
+        if (slug) {
+            // This will be handled in app.js if integrated, 
+            // but we can add a listener or call a function here.
+        }
+    </script>
+</body>
+</html>
