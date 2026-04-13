@@ -73,13 +73,28 @@ async function loadFeaturedDestinations() {
     }
 }
 
+let allDestinations = [];
+
 async function loadAllDestinations() {
     const container = document.getElementById('destinations-list');
+    const searchInput = document.getElementById('destination-search');
     if (!container) return;
 
     try {
         const data = await fetchData('destinations');
-        renderDestinations(data.destinations, container);
+        allDestinations = data.destinations;
+        renderDestinations(allDestinations, container);
+        
+        if (searchInput) {
+            searchInput.addEventListener('input', (e) => {
+                const query = e.target.value.toLowerCase();
+                const filtered = allDestinations.filter(d => 
+                    d.name.toLowerCase().includes(query) || 
+                    d.description.toLowerCase().includes(query)
+                );
+                renderDestinations(filtered, container);
+            });
+        }
     } catch (error) {
         console.error('Error loading destinations:', error);
         container.innerHTML = '<p>Unable to load destinations at this time.</p>';
@@ -112,14 +127,14 @@ async function loadGuides() {
         
         container.innerHTML = data.guides.map(guide => `
             <div class="card">
-                <div style="display: flex; gap: 1.5rem; align-items: center;">
-                    <img src="${guide.image_url}" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover;">
-                    <div>
+                <div class="guide-header">
+                    <img src="${guide.image_url}" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+                    <div class="guide-info">
                         <h3>${guide.name}</h3>
                         <p style="color: var(--accent);">${guide.experience_years} Years Experience</p>
                     </div>
                 </div>
-                <p style="margin-top: 1.5rem; color: var(--text-muted);">${guide.bio}</p>
+                <p style="margin-top: 1.5rem; color: var(--text-muted); word-wrap: break-word; overflow-wrap: break-word;">${guide.bio}</p>
                 <div style="margin-top: 1rem; font-size: 0.9rem;">
                     Rating: ${'★'.repeat(guide.rating)}${'☆'.repeat(5 - guide.rating)}
                 </div>

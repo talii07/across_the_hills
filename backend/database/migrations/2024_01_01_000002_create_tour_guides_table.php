@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->text('bio');
-            $table->string('image_url');
+            $table->string('image_url')->nullable();
             $table->integer('experience_years');
             $table->integer('rating')->default(5);
             $table->timestamps();
